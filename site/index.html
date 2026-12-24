@@ -124,6 +124,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .grp p{font-size:14.5px;color:var(--muted)}
 .grp .tag{justify-self:start;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 9px;background:var(--paper);color:var(--pink-d)}
 .grp .tag.g{color:var(--green)}
+.grp.wide{grid-column:1/-1}
+.grp .ph3{margin:-8px -8px 4px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.grp .ph3 figure{margin:0;display:grid;gap:6px}
+.grp .ph3 img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px}
+.grp .ph3 figcaption{font-size:13px;color:var(--muted);line-height:1.3}
+@media (max-width:620px){.grp .ph3{grid-template-columns:1fr}}
 @media (max-width:860px){.groups{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.groups{grid-template-columns:1fr}}
 .price-ask{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:var(--white);border:2px dashed var(--line);border-radius:20px;padding:18px 20px}
@@ -280,6 +286,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <div class="grp"><div class="ph"><img src="img/g-vupi.jpg" alt="Вупі-пай з малиною на тарілці" loading="lazy" width="1200" height="800"></div><span class="tag">Солодке</span><h3>Наполеон, вупі-паї, десерти в стаканах</h3><p>Порційні десерти, зручні для to go.</p></div>
       <div class="grp"><div class="ph"><img src="img/g-kish.jpg" alt="Кіш зі шпинатом і лососем на тарілці" loading="lazy" width="1200" height="800"></div><span class="tag g">Солоне</span><h3>Кіші й вертути</h3><p>Для сніданків і обідів: закуска до кави, а не лише солодке.</p></div>
       <div class="grp"><div class="ph"><img src="img/g-chia.jpg" alt="Чіа-пудинг з манго на тарілці" loading="lazy" width="1200" height="800"></div><span class="tag g">Ранкове</span><h3>Гранола й чіа-пудинг</h3><p>Ранкова полиця для гостей, які беруть каву на ходу.</p></div>
+      <div class="grp wide"><div class="ph3"><figure><img src="img/b-napoleon.jpg" alt="Шоколадний наполеон з вишнею в банці на столі кав'ярні" loading="lazy" width="960" height="640"><figcaption>Шоколадний наполеон з вишнею</figcaption></figure><figure><img src="img/b-malyna.jpg" alt="Кейк малиновий у банці на столі кав'ярні" loading="lazy" width="960" height="640"><figcaption>Кейк малиновий</figcaption></figure><figure><img src="img/b-profitroli.jpg" alt="Профітролі з заварним кремом та шоколадним соусом у банці" loading="lazy" width="960" height="640"><figcaption>Профітролі з заварним кремом та шоколадним соусом</figcaption></figure></div><span class="tag">Новинка</span><h3>Десерти в банці</h3><p>Порційний десерт у прозорій банці з ключем: видно шари, зручно взяти з собою.</p></div>
     </div>
     <div class="price-ask">
       <p>Прайс з оптовими цінами, цінами на полиці й маржею надсилаємо після заявки, разом із розрахунком вашої вітрини.</p>
